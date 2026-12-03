@@ -1,0 +1,16 @@
+============ CURL ============
+
+-I       Response headers
+-i       Include headers
+-L       Follow redirects
+-X       HTTP method
+-H       Custom header
+-d       Request data
+-o       Save to file
+-O       Save original filename
+-v       Verbose output
+-s       Silent mode
+
+curl URL
+curl -I URL
+curl -L URL

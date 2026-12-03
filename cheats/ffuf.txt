@@ -1,0 +1,38 @@
+========== FFUF CHEAT SHEET ==========
+
+[ BASIC OPTIONS ]
+-u        Target URL
+-w        Wordlist path
+-X        HTTP method
+-H        Custom HTTP header
+-d        HTTP request body
+
+[ MATCHING ]
+-mc       Match HTTP status codes
+-ms       Match response size
+-mw       Match word count
+-mr       Match regular expression
+
+[ FILTERING ]
+-fc       Filter HTTP status codes
+-fs       Filter response size
+-fw       Filter word count
+-fl       Filter line count
+-ac       Automatic calibration
+
+[ PERFORMANCE ]
+-t        Number of threads
+-rate     Requests per second
+-timeout  Request timeout
+
+[ OUTPUT ]
+-o        Output file
+-of       Output format
+-v        Verbose output
+-c        Colourized output
+
+[ HELP ]
+ffuf -h
+man ffuf
+
+======================================

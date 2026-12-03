@@ -1,0 +1,19 @@
+============ GDB ============
+
+run           Execute program
+start         Stop at main
+break         Set breakpoint
+continue      Resume execution
+next          Step over
+step          Step into
+finish        Finish function
+backtrace     Call stack
+
+info registers
+info breakpoints
+info functions
+disassemble
+x/16x ADDRESS
+print VARIABLE
+
+quit          Exit debugger

@@ -1,0 +1,9 @@
+======= SEARCHSPLOIT =======
+
+searchsploit TERM    Search database
+-t                   Search titles
+-e                   Exact match
+-p                   Show file path
+-w                   Show web URL
+-x                   Examine entry
+--help               Help

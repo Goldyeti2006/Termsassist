@@ -1,0 +1,19 @@
+============ ZSH =============
+
+Ctrl+A    Start of line
+Ctrl+E    End of line
+Ctrl+U    Clear before cursor
+Ctrl+W    Delete previous word
+Ctrl+R    Search history
+Ctrl+L    Clear screen
+
+!!        Previous command
+!$        Previous last argument
+$(cmd)    Command substitution
+$?        Last exit status
+$$        Current process ID
+
+alias     Create command alias
+export    Export variable
+source    Load script
+autoload  Load function

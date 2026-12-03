@@ -1,0 +1,49 @@
+========== NMAP CHEAT SHEET ==========
+
+[ HOST DISCOVERY ]
+-sn       Host discovery without port scan
+-Pn       Skip host discovery
+-n        Disable DNS resolution
+
+[ PORT SCANNING ]
+-sS       TCP SYN scan
+-sT       TCP connect scan
+-sU       UDP scan
+-p 80     Scan a specific port
+-p-       Scan all TCP ports
+-F        Fast scan (100 common ports)
+--top-ports 1000
+
+[ ENUMERATION ]
+-sV       Detect service versions
+-O        Detect operating system
+-sC       Run default NSE scripts
+-A        OS, version, scripts, traceroute
+
+[ TIMING ]
+-T0       Slowest
+-T3       Normal (default)
+-T4       Faster
+-T5       Aggressive timing
+
+[ OUTPUT ]
+-v        Verbose output
+-vv       Increased verbosity
+-oN       Normal text output
+-oX       XML output
+-oA       All standard output formats
+
+[ COMMON COMMANDS ]
+nmap -sn TARGET
+nmap -sV TARGET
+nmap -p- TARGET
+nmap -sC -sV TARGET
+nmap -sV -p 80,443 TARGET
+sudo nmap -O TARGET
+nmap -sV -oN scan.txt TARGET
+
+[ HELP ]
+nmap --help
+man nmap
+
+======================================

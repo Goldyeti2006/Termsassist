@@ -1,0 +1,14 @@
+============ GIT =============
+
+git status
+git clone URL
+git add .
+git commit -m "message"
+git push
+git pull
+git log --oneline
+git diff
+git branch
+git switch BRANCH
+git stash
+git stash pop

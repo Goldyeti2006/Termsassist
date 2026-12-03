@@ -1,0 +1,27 @@
+cat > .gitignore <<'EOF'
+# Personal usage data
+*.usage
+*.log
+*.history
+
+# Runtime data
+active
+*.pid
+*.tmp
+*.sock
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+__pycache__/
+EOF

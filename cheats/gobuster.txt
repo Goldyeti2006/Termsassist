@@ -1,0 +1,13 @@
+========= GOBUSTER =========
+
+dir          Directory mode
+dns          DNS mode
+vhost        Virtual host mode
+
+-u           Target URL
+-w           Wordlist
+-t           Threads
+-x           File extensions
+-o           Output file
+-q           Quiet mode
+--help       Help

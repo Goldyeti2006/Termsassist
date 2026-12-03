@@ -1,0 +1,16 @@
+=========== LINUX ============
+
+ls -lah       List files
+pwd           Current directory
+cd -          Previous directory
+du -sh        Directory size
+df -h         Disk usage
+free -h       Memory usage
+ps aux        Running processes
+ss -tuln      Listening sockets
+ip addr       Network interfaces
+find          Find files
+grep          Search text
+chmod         Change permissions
+chown         Change ownership
+man           Manual

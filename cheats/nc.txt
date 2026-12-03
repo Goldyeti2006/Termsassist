@@ -1,0 +1,12 @@
+=========== NETCAT ===========
+
+-v       Verbose output
+-n       Disable DNS resolution
+-u       UDP mode
+-w       Connection timeout
+-z       Connection checking
+
+nc HOST PORT
+nc -h
+
+Options vary by implementation.
