@@ -1,3 +1,8 @@
+
+
+https://github.com/user-attachments/assets/5a409c95-28f2-4fef-915d-5ca9c0d86add
+
+
 # TermAssist
 
 **Context-aware command cheat sheets, right inside your terminal.**
