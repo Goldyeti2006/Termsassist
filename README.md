@@ -1,5 +1,4 @@
 
-
 https://github.com/user-attachments/assets/5a409c95-28f2-4fef-915d-5ca9c0d86add
 
 
@@ -130,6 +129,7 @@ TermAssist started as a personal quality-of-life improvement while learning cybe
 The goal is simple: spend less time searching for syntax and more time understanding and using the tools.
 
 This project is free and community-oriented.
+<img width="1046" height="280" alt="Screenshot 2026-12-03 162544" src="https://github.com/user-attachments/assets/932dc872-0c08-4414-b953-b3778850e9f0" />
 
 ## License
 
